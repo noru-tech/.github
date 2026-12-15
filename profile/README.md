@@ -14,10 +14,10 @@ personal-data flows and privacy data maps from source code, and GRC checks that 
 
 <br>
 
-<a href="https://github.com/noru-tech/agent-change-control"><img src="https://raw.githubusercontent.com/noru-tech/agent-change-control/main/docs/assets/agent-change-control-logo.png" alt="agent-change-control" width="200"></a>
-<a href="https://github.com/noru-tech/privacy-flow"><img src="https://raw.githubusercontent.com/noru-tech/privacy-flow/main/docs/assets/privacy-flow-logo.png" alt="privacy-flow" width="200"></a>
-<a href="https://github.com/noru-tech/fideslang-tools"><img src="https://raw.githubusercontent.com/noru-tech/fideslang-tools/main/assets/fideslang-tools.png" alt="fideslang-tools" width="200"></a>
-<a href="https://github.com/noru-tech/noru-grc-engineering"><img src="https://raw.githubusercontent.com/noru-tech/noru-grc-engineering/main/docs/assets/grc-engineering.png" alt="noru-grc-engineering" width="200"></a>
+<a href="https://github.com/noru-tech/agent-change-control"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noru-tech/.github/main/profile/assets/agent-change-control-dark.png"><img src="https://raw.githubusercontent.com/noru-tech/agent-change-control/main/docs/assets/agent-change-control-logo.png" alt="agent-change-control" width="200"></picture></a>
+<a href="https://github.com/noru-tech/privacy-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noru-tech/.github/main/profile/assets/privacy-flow-dark.png"><img src="https://raw.githubusercontent.com/noru-tech/privacy-flow/main/docs/assets/privacy-flow-logo.png" alt="privacy-flow" width="200"></picture></a>
+<a href="https://github.com/noru-tech/fideslang-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noru-tech/.github/main/profile/assets/fideslang-tools-dark.png"><img src="https://raw.githubusercontent.com/noru-tech/fideslang-tools/main/assets/fideslang-tools.png" alt="fideslang-tools" width="200"></picture></a>
+<a href="https://github.com/noru-tech/noru-grc-engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noru-tech/.github/main/profile/assets/noru-grc-engineering-dark.png"><img src="https://raw.githubusercontent.com/noru-tech/noru-grc-engineering/main/docs/assets/grc-engineering.png" alt="noru-grc-engineering" width="200"></picture></a>
 
 </div>
 
