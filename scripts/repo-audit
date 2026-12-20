@@ -44,6 +44,7 @@ ISSUE_LABEL = "repo-audit"
 #   meta     the org's .github repository: health files only
 PROFILES = {
     "agent-change-control": "tool",
+    "alchesec": "tool",
     "fideslang-tools": "tool",
     "privacy-flow": "tool",
     "change-risk": "tool",

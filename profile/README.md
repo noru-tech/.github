@@ -34,6 +34,7 @@ personal-data flows and privacy data maps from source code, and GRC checks that 
 | Require independent human approval for agent-written code | [agent-change-control](https://github.com/noru-tech/agent-change-control) |
 | Give each change a risk tier and the controls it must meet | [change-risk](https://github.com/noru-tech/change-risk) |
 | See where personal data goes in your code | [privacy-flow](https://github.com/noru-tech/privacy-flow) |
+| Harden Alchemy TypeScript IaC stacks (Cloudflare, AWS, GCP) | [alchesec](https://github.com/noru-tech/alchesec) |
 | Validate, merge and graph Fides data maps | [fideslang-tools](https://github.com/noru-tech/fideslang-tools) |
 | Find out what your code proves about SOC 2 and ISO 27001 | [compliance-audit-skill](https://github.com/noru-tech/compliance-audit-skill) |
 | Keep compliance records in the repository and enforce them in CI | [noru-grc-engineering](https://github.com/noru-tech/noru-grc-engineering) |
@@ -41,11 +42,11 @@ personal-data flows and privacy data maps from source code, and GRC checks that 
 
 ## Command-line tools
 
-Rust, offline and deterministic: the same input always gives the same result, with no model in the
-loop.
+Offline and deterministic: the same input always gives the same result, with no model in the loop.
 
 | Tool | What it is | Install |
 | --- | --- | --- |
+| [alchesec](https://github.com/noru-tech/alchesec) | Security scanner, blast-radius analyzer, Effect policy guardrail (`alchesec/policy`), and MCP server for Alchemy TypeScript IaC stacks (50 rules across Alchemy Core, Cloudflare, AWS, and GCP; SOC 2 / ISO 27001 + SARIF). | `bunx alchesec` / `npx alchesec` |
 | [agent-change-control](https://github.com/noru-tech/agent-change-control) (`acc`) | Change control for code written by AI coding agents. Checks each change for independent human approval and emits SARIF and in-toto statements. | `brew install noru-tech/tap/acc` |
 | [change-risk](https://github.com/noru-tech/change-risk) (`crisk`) | Risk tiers from changed paths, a sensitivity map and declared facts, as an in-toto predicate that `acc` reads to apply each tier's requirements. | `brew install noru-tech/tap/crisk` |
 | [privacy-flow](https://github.com/noru-tech/privacy-flow) (`piiflow`) | Finds where personal data goes in TypeScript, JavaScript and Python: logs, third-party SDKs, LLM providers and outbound HTTP. Every hop cited, with SARIF and Fides output. | `brew install noru-tech/tap/piiflow` |
@@ -70,6 +71,7 @@ Each usable on its own.
 | [`noru-tech/agent-change-control`](https://github.com/noru-tech/agent-change-control/blob/main/docs/github-action.md) | Flags an agent-written change until a human independent of its author or operator approves the current head, with SARIF output. |
 | [`noru-tech/change-risk`](https://github.com/noru-tech/change-risk/blob/main/docs/github-action.md) | Assesses the change's risk tier from the target branch's map and policy, and reports the reasons. |
 | [`noru-tech/privacy-flow`](https://github.com/noru-tech/privacy-flow/blob/main/docs/github-action.md) | Reports the personal-data flows a pull request introduces as code-scanning alerts. |
+| [`noru-tech/alchesec`](https://github.com/noru-tech/alchesec) | Scans Alchemy TypeScript IaC stacks for 50 security and compliance rules, posts sticky PR comments, and uploads SARIF to code scanning. |
 | [`noru-tech/noru-ci-action`](https://github.com/noru-tech/noru-ci-action) | Re-checks a committed Noru compliance manifest and fails when it drifts from the code. Offline by default. |
 | [`noru-tech/noru-review-action`](https://github.com/noru-tech/noru-review-action) | Routes the diff to the affected Noru compliance checks and reports findings. Read-only. |
 | [`noru-tech/noru-enforce-action`](https://github.com/noru-tech/noru-enforce-action) | Makes committed compliance records a merge condition across every configured piece. |
@@ -95,6 +97,8 @@ flowchart LR
 
 ## See it running
 
+- [alchesec playground](https://noru-tech.github.io/alchesec/): 100% client-side browser playground
+  for testing and auto-hardening Alchemy stacks across all 50 rules. Nothing to install.
 - [agent-change-control-demo](https://github.com/noru-tech/agent-change-control-demo): ten pull
   requests that stay open, each showing one `acc` verdict. Nothing to install.
 - [sdlc-blueprint](https://github.com/noru-tech/sdlc-blueprint): a reference repository with SDLC,
